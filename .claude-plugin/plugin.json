@@ -1,5 +1,6 @@
 {
   "name": "ballast-to",
+  "displayName": "Ballast.to",
   "version": "1.0.0",
   "description": "Manage cold email campaigns, read and reply to Unibox threads, and check domain DNS health in Ballast with confirmation before sending.",
   "icon": "./.claude-plugin/icon.png",
