@@ -1,0 +1,6 @@
+{
+  "ballast": {
+    "type": "http",
+    "url": "https://ballast.to/api/mcp"
+  }
+}
