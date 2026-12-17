@@ -1,7 +1,9 @@
 {
-  "name": "ballast",
+  "name": "ballast-to",
   "version": "1.0.0",
   "description": "Manage cold email campaigns, read and reply to Unibox threads, and check domain DNS health in Ballast with confirmation before sending.",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://ballast.to/legal/privacy",
   "author": {
     "name": "Ballast",
     "email": "contact@ballast.to",
