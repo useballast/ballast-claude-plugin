@@ -10,7 +10,7 @@
     "email": "contact@ballast.to",
     "url": "https://ballast.to"
   },
-  "homepage": "https://ballast.to/docs/mcp",
+  "homepage": "https://ballast.to",
   "repository": "https://github.com/useballast/ballast-claude-plugin",
   "license": "MIT",
   "keywords": [
