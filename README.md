@@ -13,15 +13,12 @@ Connect your [Ballast](https://ballast.to) cold email workspace to Claude Code, 
   - **Replies (Unibox)**: `get_inbox_filters`, `list_threads`, `get_thread`, `send_reply`, `label_thread`
 - **Outreach skill (`/ballast-outreach`)**: Guides domain DNS diagnostics, draft campaign building, and Unibox replies while enforcing Ballast's two-step confirmation flow.
 
-## Safety and confirmation
+## Opt-outs and safety
 
+- Every campaign email includes a one-click unsubscribe header, and unsubscribed or suppressed contacts are automatically skipped across the entire workspace. You can also add addresses or domains to the workspace suppression list with `add_suppressions`.
 - Launching a campaign, sending a reply, importing leads, and adding suppressions use a two-step confirmation flow: Ballast returns an exact preview and waits for explicit user confirmation before executing.
 - You sign in with your Ballast account and pick a single workspace on the OAuth consent page. Client (view-only) members cannot run MCP actions.
 - Revoke access anytime under **Settings -> API keys -> Connected apps** in the Ballast dashboard.
-
-## Full toolset
-
-By default, the MCP endpoint exposes the 29 core outreach tools. To expose every admin and configuration endpoint (webhooks, custom labels, placement tests, warmup settings), connect with `https://ballast.to/api/mcp?toolset=full`.
 
 ## Links
 
